@@ -1,0 +1,7 @@
+environment = "uat"
+location    = "centralindia"
+tags = {
+  ManagedBy   = "Terraform"
+  Environment = "uat"
+  Architecture = "ALZ-Hub-Spoke"
+}

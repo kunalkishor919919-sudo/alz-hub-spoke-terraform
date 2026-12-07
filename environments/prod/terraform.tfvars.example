@@ -1,0 +1,7 @@
+environment = "prod"
+location    = "centralindia"
+tags = {
+  ManagedBy   = "Terraform"
+  Environment = "prod"
+  Architecture = "ALZ-Hub-Spoke"
+}
